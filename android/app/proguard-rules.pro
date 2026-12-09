@@ -1,0 +1,8 @@
+-keep class io.flutter.** { *; }
+-keep class io.flutter.plugins.** { *; }
+-keep class com.fixo.** { *; }
+-dontwarn okhttp3.**
+-renamesourcefileattribute SourceFile
+-repackageclasses 'a'
+-allowaccessmodification
+-optimizationpasses 5
